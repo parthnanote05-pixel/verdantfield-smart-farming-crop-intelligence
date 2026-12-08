@@ -1,0 +1,6 @@
+{
+  "name": "VerdantField — Smart Farming & Crop Intelligence",
+  "description": "AI-powered smart farming platform featuring real-time crop analysis, automated irrigation scheduling, and localized agronomic weather insights.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
